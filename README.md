@@ -1,10 +1,7 @@
 # hcl-domino-mcp-server-by-cdata
 <!-- deprecation-banner -->
-> [!WARNING]
-> **This repository is deprecated and archived.** It is no longer maintained and will not receive updates or fixes.
->
-> - **Agentic coding** (Claude Code, Cursor, GitHub Copilot, and similar tools): use the [CData CLI](https://www.cdata.com/solutions/cli/) to give coding agents live access to HCL Domino data.
-> - **Enterprise AI and MCP**: use [CData Connect AI](https://www.cdata.com/ai/), CData's managed MCP platform, to connect AI assistants and agents to HCL Domino and other enterprise data.
+> [!IMPORTANT]
+> **This project is archived and no longer maintained.** To give Claude, ChatGPT, Cursor, and other AI tools live access to HCL Domino data, use [CData Connect AI](https://www.cdata.com/ai/), CData's managed MCP server for HCL Domino and hundreds of other sources. No drivers or local setup required.
 
 CData's Model Context Protocol (MCP) Server for HCL Domino
 
